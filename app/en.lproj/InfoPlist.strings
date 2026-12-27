@@ -1,0 +1,6 @@
+"CFBundleName" = "Photo Culler";
+"CFBundleDisplayName" = "Photo Culler";
+"NSDesktopFolderUsageDescription" = "Move selected photos to folders on your Desktop.";
+"NSDocumentsFolderUsageDescription" = "Move selected photos to folders in Documents.";
+"NSDownloadsFolderUsageDescription" = "Move selected photos to folders in Downloads.";
+"NSPhotoLibraryUsageDescription" = "Read photos, create working copies and add selections to albums. Photos are removed only after you confirm deletion.";

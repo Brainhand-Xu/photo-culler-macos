@@ -1,0 +1,6 @@
+"CFBundleName" = "照片筛查器";
+"CFBundleDisplayName" = "照片筛查器";
+"NSDesktopFolderUsageDescription" = "用于把挑好的照片归类到桌面上的文件夹。";
+"NSDocumentsFolderUsageDescription" = "用于把挑好的照片归类到「文稿」里的文件夹。";
+"NSDownloadsFolderUsageDescription" = "用于把挑好的照片归类到「下载」里的文件夹。";
+"NSPhotoLibraryUsageDescription" = "用于读取系统照片、创建工作副本并按您的选择加入相册；仅在确认待删时移除图库项目。";
